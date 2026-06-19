@@ -5,12 +5,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this is
 
 A self-paced Python learning curriculum, **not** an application. It is a set of standalone
-exercise scripts organized into 14 progressive stages, aligned to a first-year
+exercise scripts organized into 15 progressive stages, aligned to a first-year
 **Programming for Problem Solving (PPS)** + **Data Structures** course:
 
 - **Part 1 — PPS (`01_basics/` → `10_projects/`):** Python language fundamentals.
-- **Part 2 — Data Structures & Algorithms (`11_problem_solving/` → `14_nonlinear_structures/`):**
-  recursion, Big-O, searching/sorting, stacks, queues, linked lists, hashing, trees, graphs.
+- **Part 2 — Data Structures & Algorithms (`11_problem_solving/` → `15_numpy_pandas/`):**
+  recursion, Big-O, searching/sorting, stacks, queues, linked lists, hashing, trees, graphs,
+  and the library data structures (NumPy `ndarray`, pandas `DataFrame`).
 
 The human is learning by doing: each file teaches a topic and leaves `TODO` blocks for them to
 complete by hand.
@@ -49,10 +50,13 @@ then regenerate the notebook from it.
 # Run any single exercise from the repo root (paths in docstrings assume repo root):
 python3 01_basics/01_variables_and_types.py
 
-# Run the notebooks:
+# Install everything (numpy, pandas, jupyterlab, requests, rich, pytest):
 python3 -m venv .venv && source .venv/bin/activate
-pip install -r 08_libraries/requirements.txt   # requests, rich, pytest, jupyterlab
+pip install -r requirements.txt                 # root file; 08_libraries/requirements.txt is the older subset
 jupyter lab     # then open any NN_*/*.ipynb
+
+# Stage 15 needs numpy + pandas specifically:
+python3 15_numpy_pandas/01_numpy_arrays.py
 
 # Tests / linting are introduced as learning topics (Stage 7 & 10), not yet present in the repo:
 pytest          # once tests exist

@@ -1,0 +1,18 @@
+# Python Learning Curriculum — all dependencies
+# Install everything from the repo root:
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+
+# --- Run the .ipynb notebooks (all stages) ---
+jupyterlab>=4.0
+
+# --- Data Structures track: arrays & tabular data (Stage 15) ---
+numpy>=1.26
+pandas>=2.2
+
+# --- Stage 8: third-party libraries ---
+requests>=2.32
+rich>=13.7
+
+# --- Testing & tooling (Stages 7 & 10) ---
+pytest>=8.0

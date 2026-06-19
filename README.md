@@ -8,9 +8,10 @@ The roadmap is in two parts:
 
 - **Part 1 — Programming for Problem Solving (Stages 1–10):** Python language fundamentals,
   control flow, functions, files, and OOP — the tools you solve problems *with*.
-- **Part 2 — Data Structures & Algorithms (Stages 11–14):** the problem-solving method,
-  recursion, complexity (Big-O), searching/sorting, and the classic data structures
-  (stacks, queues, linked lists, hash tables, trees, graphs).
+- **Part 2 — Data Structures & Algorithms (Stages 11–15):** the problem-solving method,
+  recursion, complexity (Big-O), searching/sorting, the classic data structures
+  (stacks, queues, linked lists, hash tables, trees, graphs), and the library data
+  structures (NumPy arrays, pandas DataFrames).
 
 > Tip: you don't have to finish all of Part 1 before starting Part 2. Once you've done
 > Stages 1–6 (through OOP), you have enough Python to begin Stage 11.
@@ -230,6 +231,29 @@ Folder: `14_nonlinear_structures/`
 - **Graphs:** adjacency lists; **BFS** (queue, shortest path) and **DFS** (stack/recursion)
 
 **Practice:** tree height & leaf count, shortest path with BFS, iterative DFS.
+
+---
+
+## Stage 15 — NumPy & pandas (library data structures)
+Folder: `15_numpy_pandas/`  ·  `pip install numpy pandas`
+
+After building data structures by hand, meet the production-grade ones:
+
+- **NumPy `ndarray`** — a contiguous, single-type array: vectorized math, slicing,
+  shapes/axes, built-in sort/search, boolean masking. Why it beats a list of numbers.
+- **pandas `Series` / `DataFrame`** — the table data structure for real data (CSV/Excel/SQL):
+  select, filter, sort, add columns, and `groupby` (a hash-map over a key column).
+
+**Practice:** vectorized temperature conversion, list-vs-NumPy timing, filter + groupby on a table.
+
+---
+
+## Setup — install everything at once
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt    # numpy, pandas, jupyterlab, requests, rich, pytest
+```
 
 ---
 
