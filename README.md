@@ -1,6 +1,19 @@
-# Python Learning Roadmap (Practical Focus)
+# Python Learning Roadmap — Programming for Problem Solving & Data Structures
 
-A hands-on, step-by-step path to learn Python from scratch. Each stage has a folder with small exercises. **Goal: write code every day, don't just read.**
+A hands-on, step-by-step path to learn Python from scratch, aligned to a first-year
+**Programming for Problem Solving (PPS)** + **Data Structures** course. Each stage has a
+folder with small exercises. **Goal: write code every day, don't just read.**
+
+The roadmap is in two parts:
+
+- **Part 1 — Programming for Problem Solving (Stages 1–10):** Python language fundamentals,
+  control flow, functions, files, and OOP — the tools you solve problems *with*.
+- **Part 2 — Data Structures & Algorithms (Stages 11–14):** the problem-solving method,
+  recursion, complexity (Big-O), searching/sorting, and the classic data structures
+  (stacks, queues, linked lists, hash tables, trees, graphs).
+
+> Tip: you don't have to finish all of Part 1 before starting Part 2. Once you've done
+> Stages 1–6 (through OOP), you have enough Python to begin Stage 11.
 
 ---
 
@@ -159,11 +172,64 @@ Choose **one track** and build 2–3 real projects:
 
 | Track | Tools | Project ideas |
 |---|---|---|
+| **DSA / Problem Solving** | stdlib only | Maze solver (BFS), expression evaluator (stacks), mini spell-checker (hashing) |
 | Web Backend | FastAPI / Flask | Todo API, URL shortener |
 | Data / Analytics | pandas, matplotlib | Analyze a public dataset, build a dashboard |
 | Automation | os, requests, schedule | Auto-rename files, scrape & email reports |
-| DevOps / Cloud | boto3, docker, click | CLI to manage AWS resources |
 | Testing / Quality | pytest, ruff, mypy | Add tests + CI to one of your earlier projects |
+
+> For your course, the **DSA / Problem Solving** track is the most relevant — it reuses the
+> data structures from Stages 11–14.
+
+---
+
+# Part 2 — Data Structures & Algorithms
+
+## Stage 11 — Problem Solving & Recursion
+Folder: `11_problem_solving/`
+
+- A repeatable method: understand → examples → plan (pseudocode) → code → test
+- Pseudocode, flowcharts, and tracing/dry-running code by hand
+- What an algorithm is; edge cases
+- Recursion: base case vs recursive case, the call stack
+- Classic recursion: factorial, sum, Fibonacci, GCD, Towers of Hanoi
+
+**Practice:** power, GCD, recursive string reversal.
+
+---
+
+## Stage 12 — Complexity, Searching & Sorting
+Folder: `12_searching_sorting/`
+
+- Algorithm complexity with **Big-O**: O(1), O(log n), O(n), O(n log n), O(n²)
+- Worst case, dropping constants, time vs space complexity
+- **Searching:** linear search (O(n)), binary search (O(log n), needs a sorted list)
+- **Sorting:** bubble, selection, insertion, merge, quick — by hand, then compare to `sorted()`
+
+**Practice:** count comparisons/swaps to *see* the complexity differences.
+
+---
+
+## Stage 13 — Linear Data Structures
+Folder: `13_linear_structures/`
+
+- **Stack** (LIFO): push/pop/peek; balanced brackets, undo, palindromes
+- **Queue** (FIFO) with `collections.deque`; why `list.pop(0)` is O(n); circular queue, deque
+- **Linked list** (nodes + references): singly & doubly; insert/delete/traverse/reverse
+- Trade-offs vs Python's built-in `list`
+
+**Practice:** reverse a list with a stack, delete from a linked list, build a circular queue.
+
+---
+
+## Stage 14 — Non-linear Data Structures
+Folder: `14_nonlinear_structures/`
+
+- **Hashing & hash tables:** hash functions, collisions (chaining), load factor; why `dict`/`set` are fast
+- **Trees & BSTs:** root/parent/child/leaf/height; in-/pre-/post-order traversals; search & insert
+- **Graphs:** adjacency lists; **BFS** (queue, shortest path) and **DFS** (stack/recursion)
+
+**Practice:** tree height & leaf count, shortest path with BFS, iterative DFS.
 
 ---
 

@@ -10,6 +10,24 @@ By this point you know enough Python to be dangerous. Stop doing tutorials. Star
 
 ---
 
+## Track 0 — DSA / Problem Solving (recommended for your course)
+
+No third-party libraries — just the data structures from Stages 11–14.
+
+**Project ideas (pick one, build it end-to-end):**
+- **Maze solver** — read a grid from a text file, model it as a graph, find the shortest
+  path from start to exit with **BFS**. Print the path.
+- **Expression evaluator** — evaluate arithmetic like `3 + 4 * (2 - 1)` using two **stacks**
+  (operators and operands), respecting precedence and brackets.
+- **Mini spell-checker** — load a word list into a **set/hash table**, then flag words in a
+  sentence that aren't in the dictionary. Bonus: suggest near-matches.
+- **Contact book v2** — store contacts in a **binary search tree** keyed by name so listing
+  them is automatically alphabetical (in-order traversal).
+
+Write down the Big-O of your core operations in the README — that's the point of the course.
+
+---
+
 ## Track A — Web Backend (FastAPI)
 
 ```bash
