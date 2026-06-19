@@ -1,0 +1,4 @@
+requests>=2.32
+rich>=13.7
+pytest>=8.0
+jupyterlab>=4.0   # to run the .ipynb notebooks
